@@ -148,7 +148,6 @@ enterSleepMode()    // Deep sleep configuration
 
 <h2 id="license">10. License</h2>
 <p>MIT License - Free for personal/commercial use with attribution.<br>
-Contributors: Jane Smith, John Doe</p>
 <!--EndFragment-->
 </body>
 </html>
